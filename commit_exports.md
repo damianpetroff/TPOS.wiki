@@ -1,0 +1,108 @@
+# Journal de travail
+
+## 2019-03-18
+### Raphaël Margueron
+- Merge branch 'master' of github.com:damianpetroff/TPOS
+- resolve merge
+- Merge branch 'master' of github.com:damianpetroff/TPOS
+- change the waiting position from away from the buffer to next to the buffer
+- buffer size update with a slider
+
+### damianpetroff
+- Merge branch 'master' of https://github.com/damianpetroff/TPOS
+- ouiouioui
+- Merge branch 'master' of https://github.com/damianpetroff/TPOS
+- oui
+
+### quentin.michel
+- add 2 options to entitiesConsumed
+- correct p5 warning about logs
+- Merge remote-tracking branch 'origin/master'
+- Conflicts: index.html
+
+## 2019-03-11
+### Raphaël Margueron
+- canvas dynamic width
+- fix restart button
+- remove p5 library and use the cdn instead
+- a bit of gui
+- removing arrow rotations
+- autistical autoformat
+- fix arrow positions
+- buttons
+- change the entities speed direction
+- change the way of handling the constants and displaying buffers
+- auto format controls + change vars to lets
+
+
+### damianpetroff
+- UI
+- merge UI
+- resolving confilcts
+- fix color space bug on arrows
+- Merge branch 'master' of https://github.com/damianpetroff/TPOS
+- Merge branch 'master' of https://github.com/damianpetroff/TPOS
+
+
+### quentin.michel
+- Merge remote-tracking branch 'refs/remotes/origin/ui_dev'
+
+
+## 2019-03-04
+### Raphaël Margueron
+- merge with bug to resolve
+- adding the state machine for the movements of the entities
+
+
+### quentin.michel
+- entitiesSpeed works
+- Merge remote-tracking branch 'refs/remotes/origin/entitiesMovements' into ui_dev
+- Conflicts: controls.js
+- add buttons on ui and starting list of entities
+
+
+## 2019-02-25
+### Raphaël Margueron
+- positions + movement are better now
+
+### quentin.michel
+- add UI buttons
+- need to complete and debug functions
+- and need to set the speed of Entities
+
+
+## 2019-02-18
+### Raphaël Margueron
+- begin the real implementation of the movement of the entites
+- Merge branch 'master' of github.com:damianpetroff/TPOS
+- Merge branch 'master' of github.com:damianpetroff/TPOS
+- begin controls
+
+### Damian Petroff
+- merge conflicts
+- 4 arrows in each direction, click for fullscreen, bootstrap integration, header draft and added ressource folder
+
+### quentin.michel
+- update bufferCell with color
+- add bufferCell and working
+
+
+## 2019-01-23
+### Raphaël Margueron
+- add better way of moving the entites + remove useless classes + automatic sizes for buffers
+
+
+## 2019-01-09
+### Raphaël Margueron
+- circular buffer begining
+
+
+## 2018-12-19
+### Raphaël Margueron
+- Merge branch 'master' of github.com:damianpetroff/TPOS
+- simple classes
+- base
+
+### Damian Petroff
+- Update README.md (x6)
+- init

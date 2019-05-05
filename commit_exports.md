@@ -1,28 +1,26 @@
-# Journal de travail
-
-## 2019-03-18
-### Raphaël Margueron
+# Monday 18.03.2019
+## Raphaël Margueron
 - Merge branch 'master' of github.com:damianpetroff/TPOS
 - resolve merge
 - Merge branch 'master' of github.com:damianpetroff/TPOS
 - Changed the waiting position from away from the buffer to next to the buffer
 - Buffer size update with a slider
 
-### Damian Petroff
+## Damian Petroff
 - Merge branch 'master' of https://github.com/damianpetroff/TPOS
 - JS workarounds in order to display the color of the entities in the DOM.
 - Merge branch 'master' of https://github.com/damianpetroff/TPOS
 - Final UI version
 - Added content in header of the page
 
-### Quentin Michel
+## Quentin Michel
 - add 2 options to entitiesConsumed
 - correct p5 warning about logs
 - Merge remote-tracking branch 'origin/master'
 - Conflicts: index.html
 
-## 2019-03-11
-### Raphaël Margueron
+# Monday 11.03.2019
+## Raphaël Margueron
 - canvas dynamic width
 - fix restart button
 - remove p5 library and use the cdn instead
@@ -36,83 +34,83 @@
 - auto format controls + change vars to lets
 
 
-### Damian Petroff
+## Damian Petroff
 - Fix the colorspace bug on arrows
 - Merge branch 'master' of https://github.com/damianpetroff/TPOS
 - Merge branch 'master' of https://github.com/damianpetroff/TPOS
 
 
-### Quentin Michel
+## Quentin Michel
 - Merge remote-tracking branch 'refs/remotes/origin/ui_dev'
 
 
-## 2019-03-04
-### Raphaël Margueron
+# Monday 04.03.2019
+## Raphaël Margueron
 - merge with bug to resolve
 - adding the state machine for the movements of the entities
 
-### Damian Petroff
+## Damian Petroff
 - UI design, responsiveness
 - merge UI and all other branches
 - resolving confilcts
 
-### Quentin Michel
+## Quentin Michel
 - entitiesSpeed works
 - Merge remote-tracking branch 'refs/remotes/origin/entitiesMovements' into ui_dev
 - Conflicts: controls.js
 - add buttons on ui and starting list of entities
 
 
-## 2019-02-25
-### Raphaël Margueron
+# Monday 25.02.2019
+## Raphaël Margueron
 - positions + movement are better now
 
-### Damian Petroff
+## Damian Petroff
 - Made the poster
 
-### Quentin Michel
+## Quentin Michel
 - add UI buttons
 - need to complete and debug functions
 - and need to set the speed of Entities
 
 
-## 2019-02-18
-### Raphaël Margueron
+# Monday 18.02.2019
+## Raphaël Margueron
 - begin the real implementation of the movement of the entites
 - Merge branch 'master' of github.com:damianpetroff/TPOS
 - Merge branch 'master' of github.com:damianpetroff/TPOS
 - begin controls
 
-### Damian Petroff
+## Damian Petroff
 - Merge all conflicts
 - Made some functions to draw arrows (entry and exit of buffer), draw 4 arrows in each direction
 - Added a functionnality that ables to click on the canvas to enter fullscreen mode
 
-### Quentin Michel
+## Quentin Michel
 - Update bufferCell with color
 - Add bufferCell and working
 
 
-## 2019-01-23
-### Raphaël Margueron
+# Wednesday 23.01.2019
+## Raphaël Margueron
 - Add a better way of moving the entites + remove useless classes + automatic sizes for buffers
 
-### Damian Petroff
+## Damian Petroff
 - Bootstrap integration
 - Header of the main page draft
 - Added ressource folder
 
-## 2019-01-09
-### Raphaël Margueron
+# Wednesday 09.01.2019
+## Raphaël Margueron
 - Circular buffer begining
 
 
-## 2018-12-19
-### Raphaël Margueron
+# Wednesday 19.12.2018
+## Raphaël Margueron
 - Merge branch 'master' of github.com:damianpetroff/TPOS
 - simple classes
 - base
 
-### Damian Petroff
+## Damian Petroff
 - Update README.md (x6)
 - init

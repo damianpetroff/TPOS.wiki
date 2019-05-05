@@ -5,16 +5,17 @@
 - Merge branch 'master' of github.com:damianpetroff/TPOS
 - resolve merge
 - Merge branch 'master' of github.com:damianpetroff/TPOS
-- change the waiting position from away from the buffer to next to the buffer
-- buffer size update with a slider
+- Changed the waiting position from away from the buffer to next to the buffer
+- Buffer size update with a slider
 
-### damianpetroff
+### Damian Petroff
 - Merge branch 'master' of https://github.com/damianpetroff/TPOS
-- ouiouioui
+- JS workarounds in order to display the color of the entities in the DOM.
 - Merge branch 'master' of https://github.com/damianpetroff/TPOS
-- oui
+- Final UI version
+- Added content in header of the page
 
-### quentin.michel
+### Quentin Michel
 - add 2 options to entitiesConsumed
 - correct p5 warning about logs
 - Merge remote-tracking branch 'origin/master'
@@ -35,16 +36,13 @@
 - auto format controls + change vars to lets
 
 
-### damianpetroff
-- UI
-- merge UI
-- resolving confilcts
-- fix color space bug on arrows
+### Damian Petroff
+- Fix the colorspace bug on arrows
 - Merge branch 'master' of https://github.com/damianpetroff/TPOS
 - Merge branch 'master' of https://github.com/damianpetroff/TPOS
 
 
-### quentin.michel
+### Quentin Michel
 - Merge remote-tracking branch 'refs/remotes/origin/ui_dev'
 
 
@@ -53,8 +51,12 @@
 - merge with bug to resolve
 - adding the state machine for the movements of the entities
 
+### Damian Petroff
+- UI design, responsiveness
+- merge UI and all other branches
+- resolving confilcts
 
-### quentin.michel
+### Quentin Michel
 - entitiesSpeed works
 - Merge remote-tracking branch 'refs/remotes/origin/entitiesMovements' into ui_dev
 - Conflicts: controls.js
@@ -65,7 +67,10 @@
 ### Raphaël Margueron
 - positions + movement are better now
 
-### quentin.michel
+### Damian Petroff
+- Made the poster
+
+### Quentin Michel
 - add UI buttons
 - need to complete and debug functions
 - and need to set the speed of Entities
@@ -79,22 +84,27 @@
 - begin controls
 
 ### Damian Petroff
-- merge conflicts
-- 4 arrows in each direction, click for fullscreen, bootstrap integration, header draft and added ressource folder
+- Merge all conflicts
+- Made some functions to draw arrows (entry and exit of buffer), draw 4 arrows in each direction
+- Added a functionnality that ables to click on the canvas to enter fullscreen mode
 
-### quentin.michel
-- update bufferCell with color
-- add bufferCell and working
+### Quentin Michel
+- Update bufferCell with color
+- Add bufferCell and working
 
 
 ## 2019-01-23
 ### Raphaël Margueron
-- add better way of moving the entites + remove useless classes + automatic sizes for buffers
+- Add a better way of moving the entites + remove useless classes + automatic sizes for buffers
 
+### Damian Petroff
+- Bootstrap integration
+- Header of the main page draft
+- Added ressource folder
 
 ## 2019-01-09
 ### Raphaël Margueron
-- circular buffer begining
+- Circular buffer begining
 
 
 ## 2018-12-19
